@@ -6,7 +6,7 @@ Privacy policies for SeekPi apps, published with GitHub Pages at https://doodlle
 | --- | --- |
 | Carvly | https://doodlleus.github.io/seekpi-policies/carvly/privacy/ |
 | Hijinks | https://doodlleus.github.io/seekpi-policies/hijinks/privacy/ |
-| Pocket Tracer | https://doodlleus.github.io/seekpi-policies/pocket-tracer/privacy/ |
+| Pocket Tracer | https://doodlleus.github.io/seekpi-policies/pocket-tracer/privacy/ (support: https://doodlleus.github.io/seekpi-policies/pocket-tracer/support/) |
 | Wander Beat | https://doodlleus.github.io/seekpi-policies/wander-beat/privacy/ (support: https://doodlleus.github.io/seekpi-policies/wander-beat/support/) |
 
 ## Adding an app
